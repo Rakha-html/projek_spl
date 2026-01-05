@@ -1,0 +1,142 @@
+html {
+	scroll-behavior: smooth;
+}
+
+. {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+}
+
+body {
+	font-family: Arial, sans-serif;
+	background: linear-gradient(135deg, #2e003e, #6a0dad, #b19cd9);
+}
+
+#navbar {
+	position: fixed;
+	top: 0;
+	width: 100%;
+	background:rgba(46, 0, 62, 0.9);
+	display: flex;
+	justify-content: spacec-between;
+	align-items: center;
+	padding: 15px 40px;
+	z-index: 1000;
+}
+	
+#judul {
+	font-size: 20px;
+	color: #fff;
+}
+
+.isinav {
+	list-style: none;
+	display: flex;
+	gap: 20px;
+}
+
+.isinav li a {
+	text-decoration: none;
+	color: #fff;
+	transition: 0.3s;
+}
+
+.isinav li a:hover {
+	color: #b19cd9;
+	text-shadow: 0 0 1px #fff;
+}
+
+#header {
+	height: 100vh;
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	align-items: center;
+}
+
+.potoku {
+	width: 200px;
+	height: 200px;
+	border-radius: 50%;
+	border: 3px solid #fff;
+	transition: transform 0,4s ease;
+}
+
+.potoku:hover {
+	transform: scale(1.1) rotate(4deg);
+}
+
+#awalan {
+	margin-top: 20px;
+	text-align: center;
+}
+
+#About {
+	height: 100vh;
+	padding: 60px;
+	text-align: center;
+}
+
+.cards {
+	display: flex;
+	justify-content: center;
+	gap: 40px;
+	margin-top: 40px
+}
+
+.card {
+	background:rgba(255, 255, 255, 0.1);
+	padding: 20px;
+	border-radius: 10%;
+	width: 200px;
+	transition: transform 0.3s ease, background 0.3s ease;
+}
+
+.card:hover {
+	transform: translateY(10px);
+	background: rgba(255, 255, 255, 0.3);
+}
+
+#kontak {
+	height: 100vh;
+	padding: 60px;
+	text-align: center;
+}
+
+form {
+	display: flex;
+	flex-direction: column;
+	gap: 15px;
+	max-width: 400px;
+	margin: 0 auto;
+	padding: 20px;
+	border: 2px solid #fff;
+	border-radius: 15px;
+	background: rgba(255, 255, 255, 0.1);
+}
+
+input, textarea {
+	padding: 20px;
+	border: none;
+	border-radius: 5px;
+	transition: box-shadow 0.3s ease, transform 0.3s ease;
+	outline: none;
+}
+
+
+button {
+	padding: 10px 20px;
+	background: #6a0dad;
+	color: #fff;
+	border: none;
+	border-radius: 5px;
+	cursor: pointer;
+	transition: background 0.3s ease. transform 0.3s ease;
+}
+
+button:hover {
+	background: #b19cd9;
+	transform: scale(1.1);
+)
+	
